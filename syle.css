@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: hsl(185, 75%, 39%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  width: 320px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.card-header {
+  background: url('images/bg-pattern-card.svg') center/cover no-repeat;
+  height: 100px;
+  position: relative;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 5px solid white;
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.card-body {
+  margin-top: 60px;
+}
+
+.card-body h3 {
+  font-size: 1.2rem;
+  color: hsl(229, 23%, 23%);
+}
+
+.card-body h3 span {
+  color: hsl(227, 10%, 46%);
+  font-weight: 400;
+  margin-left: 5px;
+}
+
+.card-body p {
+  color: hsl(227, 10%, 46%);
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+.card-footer {
+  border-top: 1px solid hsl(0, 0%, 90%);
+  padding: 20px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+}
+
+.stats div h4 {
+  color: hsl(229, 23%, 23%);
+}
+
+.stats div p {
+  color: hsl(227, 10%, 46%);
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
